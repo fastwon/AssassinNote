@@ -428,7 +428,7 @@ window.AN_DEFAULT_DATA = (function () {
 
     events: [
       {
-        id: "ev-altair-born", year: 1165, yearVerified: true, game: "acr",
+        id: "ev-altair-born", year: 1165, yearVerified: true, month: 1, day: 11, game: "acr",
         title: "알타이어의 탄생",
         summary: "어쌔신 크리드: 레벨레이션의 데이터베이스 카드에서 언급된다. [[altair|알타이어 이븐 라아하드]]는 1165년 성지에서 태어나, 겨우 부모를 알아볼 만한 나이에 강제로 [[assassins|암살단]]에 들어간다. 그는 십대가 지나기도 전에 헌신적인 제자이자 실력 있는 전사가 되었다.",
         links: [],
@@ -985,7 +985,7 @@ window.AN_DEFAULT_DATA = (function () {
         sources: at(ACR_P17, [1900, 2182])
       },
       {
-        id: "ev-acr-lost-legacy", year: 1257, game: "acr",
+        id: "ev-acr-lost-legacy", year: 1257, month: 8, day: 12, game: "acr",
         title: "잃어버린 유산",
         brief: "[[altair|알타이어]]는 책들을 폴로와 [[darim|다림]]에게 맡겨 내보내고, 도서관이 실은 선악과를 숨긴 피난처임을 알린다. 그리고 선악과는 때가 오기 전까지 절대 발견되어선 안 된다며 홀로 남는다.",
         summary: "어쌔신 크리드: 레벨레이션에서 [[ezio|에지오]]가 [[masyaf|마샤프]] 도서관에서 본 [[altair|알타이어]]의 마지막 기억이다. 알타이어가 책들을 어떻게 했느냐고 묻자, [[darim|다림]]은 일부는 폴로에게 보냈고 나머지는 자신이 알렉산드리아로 가져갈 것이라고 한다. 책을 보관하지 않을 거라면 왜 도서관을 지었느냐는 다림에게 알타이어는 몽골군이 돌아왔을 때 마샤프는 텅 비어 있어야 한다고 하고, 다림은 이곳이 도서관이 아니라 피난처라는 것을 깨닫는다. 알타이어는 이곳에 담긴 비밀이 전해질 때까지 이것을 강렬히 원하는 자들로부터 숨겨 두어야 한다며, 가족과 함께 잘 살라고 아들을 떠나보낸다. 홀로 남은 알타이어의 귀에 '큰 지혜는 큰 비탄이며, 지식이 늘어나면 슬픔도 늘어난다'는 [[al-mualim|알 무알림]]의 목소리와, 선악과가 무엇을 말하느냐며 그것을 내려놓으라고 애원하던 [[maria|마리아]]의 목소리가 되살아난다. 알타이어는 선악과에서 먼저 온 자들의 부흥과 몰락에 대한 환상과 메시지를 보았지만, 그들이 누구였고 무엇을 가져왔는지 묻는다. 그는 누가 묻거든 선악과를 키프로스나 일본, 혹은 바닷속에 버렸다고 말하라며, 선악과는 적절한 때가 되기 전에는 절대로 발견되어선 안 된다고 한다.",
@@ -1876,7 +1876,7 @@ window.AN_DEFAULT_DATA = (function () {
         sources: at(AC2_P24, [29, 45])
       },
       {
-        id: "ev-desmond-escape", year: 2003, game: "acr",
+        id: "ev-desmond-escape", year: 2003, month: 3, day: 13, game: "acr",
         title: "데스몬드의 농장 탈출",
         brief: "열여섯 살의 [[desmond|데스몬드]]는 아무 계획도 없이 농장을 떠난다. 수련 덕에 붙잡히지 않고 길을 걸어, 차를 얻어 타며 뉴욕까지 간다.",
         summary: "어쌔신 크리드: 레벨레이션의 '데스몬드의 여행' 기억에서 [[desmond|데스몬드]]가 회상하는 일이다. 열여섯 살의 데스몬드는 자기 삶을 원해 아무 계획도 없이 농장을 걸어 나갔다. 누군가 그가 사라진 것을 알아채고 '데스몬드!'라고 외치자 그는 달리기 시작했고, 그동안의 수련이 큰 도움이 되었다. 어머니가 남아 있으라고 애원했지만 그는 언덕을 내려가 개울과 강을 따라 옛 도로에 이르렀고, 어둠이 찾아오자 별을 이불 삼아 누워 잤다. 태워 달라고 하기에는 무서워 걸었고, 황무지에서 하루를 헤매기도 했다. 일리노이에서 온 소녀들을 만나 오마하와 시카고로 차를 얻어 탔고, 누군가 아무것도 없으면 뉴욕으로 가라고 해서 뉴욕으로 갔다.",
@@ -2885,7 +2885,7 @@ window.AN_DEFAULT_DATA = (function () {
         sources: at(ACR_P8, [1211, 1365])
       },
       {
-        id: "ev-acr-romani-curse", year: 1511, month: 6, game: "acr",
+        id: "ev-acr-romani-curse", year: 1511, month: 6, monthTo: 8, game: "acr",
         title: "로마니의 저주",
         brief: "[[ezio|에지오]]는 비잔티움에게 돈을 빼앗긴 로마니를 도와 병사들을 처치하고 돈을 되찾아 준다. 로마니는 앞으로 에지오를 돕기로 한다.",
         summary: "[[ezio|에지오]]는 콘스탄틴 구역의 로마니를 찾아간다. 로마니의 우두머리는 오늘 비잔티움 놈들이 일 년 수입의 절반을 가져갔다며, 수 세기 동안 마녀와 마법사라는 딱지가 붙어 모략을 당해 왔지만 이제는 그 거짓말을 받아들이겠다고 한다. 그녀의 계획은 동전 상자에 손댄 자들을 이교도의 저주에 걸린 것처럼 하나씩 죽이는 것으로, 로마니의 저주가 오히려 축복이 되어 사람들이 자신들을 내버려 둘 것이라는 생각이다. 에지오는 로마니들과 함께 상자를 옮기는 [[templars|템플 기사단]] 병사들을 처치하고 돈을 되찾아 주고, 로마니는 앞으로 필요한 게 있으면 언제든 말하라고 한다.",
@@ -2893,7 +2893,7 @@ window.AN_DEFAULT_DATA = (function () {
         sources: at(ACR_P9, [133, 906])
       },
       {
-        id: "ev-acr-vali-death", year: 1511, month: 6, game: "acr",
+        id: "ev-acr-vali-death", year: 1511, month: 6, monthTo: 8, game: "acr",
         title: "발리의 최후",
         brief: "[[vali|발리]]가 암살자들을 납치해 [[assassins|암살단]]의 자산을 넘기라고 요구한다. [[ezio|에지오]]는 인질들을 구하고, 발리는 암살단이 자신의 고향 왈라키아를 지켜 주지 않았다며 숨진다.",
         summary: "견습 암살자는 [[ezio|에지오]]에게 [[vali|발리]]가 아침에 은신처에서 형제 두 명을 납치했으며, 이제 [[assassins|암살단]]의 자산을 [[templars|템플 기사단]]에게 넘기라고 요구하고 있다고 알린다. 에지오는 인질을 무기로 쓰는 자와는 협상하지 않는다며 그들을 찾아 처단하겠다고 하고, 갈라타 곳곳에서 납치된 암살자들을 구한다. 구출된 암살자는 이것이 암살자들을 본부에서 끌어내려는 계략이었고 발리가 지금 본부로 가고 있다고 알린다. 본부에 나타난 발리는 에지오 혼자서는 이 도시를 구할 수 없다며 달아나고, 지붕 위에서 뒤따르던 견습생이 그를 처치한다. 발리는 한때 암살단의 신념이 자신에게 전부였지만, 투르크가 왈라키아로 진군했을 때 암살단은 침략을 막기 위해 아무것도 하지 않았다며, 사람의 철학이 그의 집과 가족을 지켜 줄 수 없다면 무엇 때문에 믿어야 하느냐고 말하고 숨진다.",
@@ -2901,7 +2901,7 @@ window.AN_DEFAULT_DATA = (function () {
         sources: at(ACR_P9, [1426, 1950])
       },
       {
-        id: "ev-acr-letter4", year: 1511, month: 8, game: "acr",
+        id: "ev-acr-letter4", year: 1511, month: 6, monthTo: 8, game: "acr",
         title: "열쇠 하나와 지도",
         summary: "어쌔신 크리드: 레벨레이션의 기억이다. [[ezio|에지오]]는 [[claudia|클라우디아]]에게 보내는 편지에서, 드디어 [[masyaf|마샤프]] 열쇠 하나를 찾았고 다른 열쇠의 소재를 알려 줄 신호와 문양으로 암호화된 지도도 찾았다고 쓴다. 자신은 풀 수 없지만 해독을 도와줄 [[venice|베네치아]] 여성을 만났다고 한다. [[templars|템플 기사단]]이 열쇠 하나를 가지고 있어 되찾으려면 암살자들 이상의 도움이 필요하며, 오스만 정부에 친구를 만들 수 있다면 이 도시의 비밀에 더 가까이 갈 수 있을 것이라고 쓴다.",
         links: ["sofia-sartor"],
@@ -2924,7 +2924,7 @@ window.AN_DEFAULT_DATA = (function () {
         sources: at(ACR_P10, [1167, 1409])
       },
       {
-        id: "ev-acr-fourth-part", year: 1511, month: 8, game: "acr",
+        id: "ev-acr-fourth-part", year: 1511, month: 8, monthTo: 12, game: "acr",
         title: "세상의 네 번째 부분",
         brief: "[[ezio|에지오]]는 [[duccio|두치오]]를 쫓아내고 [[sofia-sartor|소피아]]의 소포를 찾아 준다. 소포는 신대륙이 그려진 발트제뮐러 지도였고, 소피아는 첫 번째 책의 위치를 알려 준다.",
         summary: "부두에서 [[duccio|두치오]]가 [[sofia-sartor|소피아]]에게 수작을 걸다가 [[ezio|에지오]]를 보고 달아난다. 에지오는 그가 몇 년 전 여동생에게 집적댔던 개 같은 놈이라고 소개한다. 소피아는 소포를 받으러 왔지만 선장의 서류가 제대로 되지 않아 하루 종일 기다리고 있다고 하고, 에지오는 규칙을 우회할 방법을 안다며 소포를 찾아다 그녀의 가게로 가져간다. 소포는 마르틴 발트제뮐러의 지도 인쇄본으로, 소피아는 아메리고 베스푸치가 기록한 새로운 땅을 보여 주고 에지오는 불쌍한 크리스토퍼 콜럼버스라며 역사는 엉뚱하게 흘러간다고 한다. 소피아는 약속대로 해독한 지도로 첫 번째 책의 위치를 알려 주며, 세상이 잃어버린 지식인 이 책들을 꼭 다시 찾아야 하고 사본을 만들고 싶다고 한다.",
@@ -2932,14 +2932,14 @@ window.AN_DEFAULT_DATA = (function () {
         sources: at(ACR_P11, [63, 564])
       },
       {
-        id: "ev-acr-galata-key", year: 1511, month: 8, game: "acr",
+        id: "ev-acr-galata-key", year: 1511, month: 8, monthTo: 12, game: "acr",
         title: "신호와 문양, 그리고 갈라타 탑",
         summary: "[[ezio|에지오]]는 [[sofia-sartor|소피아]]가 알려 준 곳에서 [[niccolo-polo|니콜로 폴로]]가 숨긴 첫 번째 책을 찾고, 그 단서를 따라 갈라타 탑의 비밀 통로로 들어간다. 탑 아래 지하를 지난 에지오는 두 번째 [[masyaf|마샤프]] 열쇠를 손에 넣는다.",
         links: ["constantinople"],
         sources: at(ACR_P11, [564, 1460])
       },
       {
-        id: "ev-acr-letter5", year: 1511, month: 8, game: "acr",
+        id: "ev-acr-letter5", year: 1511, month: 8, monthTo: 12, game: "acr",
         title: "쉴레이만과의 친분",
         brief: "[[ezio|에지오]]는 [[claudia|클라우디아]]에게 [[suleiman|쉴레이만]] 왕자와 친분을 맺고 [[janissaries|예니체리]] 안의 [[templars|템플 기사단]]을 조사하고 있으며, [[sofia-sartor|소피아]]와 함께하는 게 행복하다고 쓴다.",
         summary: "어쌔신 크리드: 레벨레이션의 기억이다. [[ezio|에지오]]는 [[claudia|클라우디아]]에게 보내는 편지에서, 나이에 걸맞지 않게 강하고 명석한 오스만 왕자 [[suleiman|쉴레이만]]과 친분을 맺었으며 그의 제안에 따라 [[janissaries|예니체리]] 안에 숨어 있을지 모르는 [[templars|템플 기사단]]을 조사하고 있다고 쓴다. 운이 따른다면 그들이 템플 기사단의 핵심 지도층에게 자신을 인도할 것이라고 한다. 그동안 [[venice|베네치아]] 여인 [[sofia-sartor|소피아 사르토]]가 숨겨진 [[masyaf|마샤프]] 열쇠를 찾는 것을 돕고 있으며, 열정과 활력이 넘치는 그녀와 함께 일하는 게 행복하지만 아직 자신이 여기 머무는 이유와 진짜 소명은 말하지 않았다고 쓴다. 우리의 투쟁에 스스로 끼어들지 않는다면 그녀가 싸움에 휘말릴 일은 없을 것이라고 한다.",
@@ -2947,7 +2947,7 @@ window.AN_DEFAULT_DATA = (function () {
         sources: at(ACR_P12, [12, 63])
       },
       {
-        id: "ev-acr-janissaries", year: 1511, month: 8, game: "acr",
+        id: "ev-acr-janissaries", year: 1511, month: 8, monthTo: 12, game: "acr",
         title: "예니체리",
         brief: "[[ezio|에지오]]는 상인들의 물건을 빼앗는 [[janissaries|예니체리]]의 대장 [[tarik-barleti|타릭]]을 미행하고, 그가 [[manuel-palaiologos|마누엘]]을 만나러 가는 것을 알아낸다.",
         summary: "바자에서 [[ezio|에지오]]는 [[janissaries|예니체리]]가 수입품이라는 이유만으로 상품 대부분을 가져가 버렸다는 상인의 불평을 듣고, 예니체리 대장 [[tarik-barleti|타릭 바레티]]를 찾아 뒤를 밟는다. 타릭은 [[selim|셀림]]이 곧 선한 영혼과 강한 힘으로 이 도시에 돌아오기를 기도한다고 하고, 메흐메드의 업적 중 이 바자가 가장 훌륭하다고 생각한다고 말한다. 그는 제국이 병들었고 [[bayezid|베야지트]]는 늙었다며 가슴 아파한다. 예니체리 한 명이 [[manuel-palaiologos|마누엘]]이 만남을 허락해 무기고 문에서 기다린다고 알리자, 타릭은 너구리 같은 노인이라며 그를 만나러 간다.",
@@ -2955,7 +2955,7 @@ window.AN_DEFAULT_DATA = (function () {
         sources: at(ACR_P12, [110, 843])
       },
       {
-        id: "ev-acr-arsenal-gates", year: 1511, month: 8, game: "acr",
+        id: "ev-acr-arsenal-gates", year: 1511, month: 8, monthTo: 12, game: "acr",
         title: "무기고의 문",
         brief: "[[tarik-barleti|타릭]]이 [[manuel-palaiologos|마누엘]]에게 무기를 넘기려 하자, [[ezio|에지오]]와 [[yusuf-tazim|유수프]]는 [[janissaries|예니체리]]에 대한 시민들의 분노를 부추겨 무기고 문을 연다.",
         summary: "무기고 문에서 [[manuel-palaiologos|마누엘]]은 [[tarik-barleti|타릭]]에게 수량은 확인해도 좋지만 자신이 직접 물건을 보고 품질을 확인하기 전에는 돈을 내주지 않겠다고 하고, 냉소적이지 않은 믿음은 빈 허울일 뿐이라고 한다. 타릭은 마누엘이 무기고를 둘러보고 만족하면 화물을 원하는 곳으로 운반해 주겠다고 하고, 마누엘은 이번 주 안에 지도를 그려 주겠다고 한다. 무기를 실은 배가 무기고에 들어왔다는 소식을 듣고 온 [[yusuf-tazim|유수프]]와 만난 [[ezio|에지오]]는 무기를 직접 보고 싶다며, [[janissaries|예니체리]]에게 시달리는 상인과 시민들의 분노를 부추겨 무기고 문을 열 계획을 세운다. 유수프는 동의하는 척 자기 의도를 밀어붙이는 게 신사적이라고 비꼬고, 에지오는 깔끔하지는 않지만 통할 거라고 한다. 포고자들을 매수해 예니체리가 타락했다고 외치게 하자 시민들이 들고일어나 무기고 문으로 밀려든다. 유수프는 사람들이 에지오를 돕고 있으니 그들을 지켜 주라고 한다.",
@@ -2963,7 +2963,7 @@ window.AN_DEFAULT_DATA = (function () {
         sources: at(ACR_P12, [843, 1173])
       },
       {
-        id: "ev-acr-arsenal-infiltration", year: 1511, month: 8, game: "acr",
+        id: "ev-acr-arsenal-infiltration", year: 1511, month: 8, monthTo: 12, game: "acr",
         title: "무기고 잠입",
         brief: "무기고에 숨어든 [[ezio|에지오]]는 [[manuel-palaiologos|마누엘]]이 팔라이올로고스 혈통의 부활을 꿈꾸며 무기를 사들이는 것을 엿듣는다.",
         summary: "무기고에 숨어든 [[ezio|에지오]]는 [[manuel-palaiologos|마누엘]]이 이 도시에서 20년을 하찮은 취급을 받으며 살았지만 드디어 제자리를 찾을 때가 온다고 말하는 것을 엿듣는다. 함께 있던 남자는 팔라이올로고스의 혈통이 회복되면 누가 그 자리에 올려 주었는지 잊지 말라고 하고, 마누엘은 그를 배반할 리 없다며 대 로마 제국은 하루아침에 이루어지지 않았으니 인내심을 가지라고 한다. 마누엘은 물건에 만족한다며 배로 데려다 달라고 하고, 하나라도 불량이 나오면 돈을 주지 않겠다고 한다.",
@@ -2971,7 +2971,7 @@ window.AN_DEFAULT_DATA = (function () {
         sources: at(ACR_P12, [1173, 1608])
       },
       {
-        id: "ev-acr-portrait", year: 1511, month: 8, game: "acr",
+        id: "ev-acr-portrait", year: 1511, month: 8, monthTo: 12, game: "acr",
         title: "여인의 초상",
         brief: "[[sofia-sartor|소피아]]는 남은 책이 두 권이라고 알려 주고, [[ezio|에지오]]는 도둑맞은 그녀의 초상화를 되찾아 준다. 소피아는 에지오가 학자가 아니라는 걸 눈치챈다.",
         summary: "[[sofia-sartor|소피아]]는 [[ezio|에지오]]에게 책 두 권만 더 찾으면 된다며, 하나는 [[topkapi|톱카프]]에, 하나는 베야지트 지구에 있다고 한다. 에지오가 가져온 책을 보고 소피아는 초기 콥틱 표지가 잘 남은 3세기경의 사본이라며 놀란다. 소피아는 가게에 도둑이 들어 아끼던 초상화를 가져갔다고 하고, 에지오는 그림을 찾아오겠다고 한다. 에지오는 도둑을 붙잡아 그림을 바자의 상인에게 팔았다는 말을 듣고, 상인에게서 초상화를 되찾는다. 소피아는 그 그림이 아버지가 스물여덟 번째 생일에 선물해 준 것으로, 알브레히트 뒤러의 작업실에서 일주일 내내 서 있으며 그려진 것이라고 한다. 소피아는 다른 책의 위치를 알려 주며, 학자가 아닌 것이 분명한 에지오에게 교회를 위해 일하느냐고 묻는다. 에지오는 교회를 위해서는 아니지만 무언가를 가르치고 있다며, 언젠가 말해 주겠다고 한다.",
@@ -2979,14 +2979,14 @@ window.AN_DEFAULT_DATA = (function () {
         sources: at(ACR_P13, [172, 508])
       },
       {
-        id: "ev-acr-forum-key", year: 1511, month: 8, game: "acr",
+        id: "ev-acr-forum-key", year: 1511, month: 8, monthTo: 12, game: "acr",
         title: "황소의 포럼과 세 번째 열쇠",
         summary: "[[ezio|에지오]]는 [[sofia-sartor|소피아]]가 알려 준 책을 찾고, 그 단서를 따라 황소의 포럼 아래로 들어간다. 그곳의 비잔티움 [[templars|템플 기사단]] 병사들은 단단한 돌로 된 문을 찾았다며, 첫 번째 열쇠도 비슷한 문 너머에서 찾았지만 그 문은 직접 연 게 아니라 지진 때문에 열렸다고 이야기한다. 화약통으로 문을 열려던 병사들을 피해 깊이 들어간 에지오는 세 번째 [[masyaf|마샤프]] 열쇠를 손에 넣는다.",
         links: ["constantinople"],
         sources: at(ACR_P13, [508, 1214])
       },
       {
-        id: "ev-acr-letter6", year: 1511, month: 8, game: "acr",
+        id: "ev-acr-letter6", year: 1511, month: 8, monthTo: 12, game: "acr",
         title: "마누엘 팔라이올로고스",
         brief: "[[ezio|에지오]]는 [[claudia|클라우디아]]에게 몰락한 비잔티움 황제의 조카 [[manuel-palaiologos|마누엘]]이 [[templars|템플 기사단]]의 우두머리 같다고 쓰고, [[sofia-sartor|소피아]]와 더 시간을 보내고 싶다고 털어놓는다.",
         summary: "어쌔신 크리드: 레벨레이션의 기억이다. [[ezio|에지오]]는 [[claudia|클라우디아]]에게 보내는 편지에서, 몰락한 비잔티움 황제의 조카인 [[manuel-palaiologos|마누엘 팔라이올로고스]]를 알게 되었고 그가 [[templars|템플 기사단]]의 리더일 것이라고 의심한다고 쓴다. 배반의 기미가 보이는 [[janissaries|예니체리]] [[tarik-barleti|타릭 바레티]]를 심문해 템플 기사단의 군대가 있는 곳을 알아내야 하며, 그때까지 [[sofia-sartor|소피아]]와 함께 숨겨진 열쇠를 찾겠다고 한다. 매 순간 기회가 줄어든다는 걸 알지만 며칠이라도 그녀와 더 시간을 보내고 싶다며, 마지막 열쇠를 찾는 날이 오면 너무 섭섭할 것 같다고 쓴다.",
@@ -2994,7 +2994,7 @@ window.AN_DEFAULT_DATA = (function () {
         sources: at(ACR_P14, [14, 63])
       },
       {
-        id: "ev-acr-into-shadows", year: 1511, month: 8, game: "acr",
+        id: "ev-acr-into-shadows", year: 1511, month: 8, monthTo: 12, game: "acr",
         title: "그림자 속으로",
         brief: "[[ezio|에지오]]는 [[suleiman|쉴레이만]]에게 [[tarik-barleti|타릭]]이 [[manuel-palaiologos|마누엘]]에게 총을 팔았다고 알린다. 쉴레이만은 [[janissaries|예니체리]]로 변장해 타릭에게 정보를 얻은 뒤 그를 죽이라고 한다.",
         summary: "[[suleiman|쉴레이만]]과 체스를 두던 [[ahmet|아메드]]는 [[bayezid|베야지트]]의 왕관을 둘러싼 자신과 형 [[selim|셀림]]의 다툼을 쉴레이만이 받아들이기 힘들 것이라고 하고, 쉴레이만은 할아버지가 삼촌을 선택했으니 그의 말이 곧 법이라고 한다. 아메드가 떠난 뒤 [[ezio|에지오]]는 [[tarik-barleti|타릭]]이 [[manuel-palaiologos|마누엘 팔라이올로고스]]라는 수전노에게 총을 팔았다고 알린다. 쉴레이만은 비잔티움의 마지막 황제가 콘스탄티누스 팔라이올로고스였다며, 그 계승자가 군대를 무장시킨다면 갈등이 커질 것이라고 한다. 에지오가 타릭을 찾아 무기를 쫓겠다고 하자, 쉴레이만은 타릭이 [[janissaries|예니체리]] 병영에 있으니 예니체리로 변장하라고 하고, 할아버지에 대한 노골적인 반역은 곧 죽음이라며 정보를 얻은 뒤 그를 죽이라고 한다.",
@@ -3002,7 +3002,7 @@ window.AN_DEFAULT_DATA = (function () {
         sources: at(ACR_P14, [112, 595])
       },
       {
-        id: "ev-acr-tarik-death", year: 1511, month: 8, game: "acr",
+        id: "ev-acr-tarik-death", year: 1511, month: 8, monthTo: 12, game: "acr",
         title: "명예, 상실, 그리고 획득",
         brief: "[[janissaries|예니체리]]로 변장한 [[ezio|에지오]]가 [[tarik-barleti|타릭]]을 처단한다. 타릭은 반역이 아니라 [[cappadocia|카파도키아]]의 비잔티움을 치려 했다고 밝히며 증거를 넘기고 숨진다.",
         summary: "[[janissaries|예니체리]]로 변장한 [[ezio|에지오]]는 병영을 지나며 예니체리들의 이야기를 엿듣는다. 그들은 [[selim|셀림]]만이 비잔티움, 맘루크, 사파위의 위협에 맞설 용기가 있는 전사인데 술탄이 사자가 아닌 고양이 [[ahmet|아메드]]를 골랐다고 하고, 아메드가 [[tarik-barleti|타릭]]에게 돈을 주며 자기 편에 붙으라고 했다는 소문을 나눈다. 셀림이 술탄을 공격했다는 이야기와, 셀림의 아들 [[suleiman|쉴레이만]]은 아직 어리지만 아름다운 마음을 가진 지금까지의 술탄과는 다른 사람이라는 이야기도 오간다. 타릭은 총들이 [[manuel-palaiologos|마누엘]]의 군대가 주둔한 [[cappadocia|카파도키아]]에 도착했고, 비잔티움이 움직이면 부르사에서 만나기로 했다고 한다. 에지오가 그를 찌르자, 타릭은 이것이 쉴레이만의 조사 결과냐며, 반역이 아니라 비잔티움 [[templars|템플 기사단]]이 안전하다고 여길 때 칠 매복을 준비하던 자만의 결과였다고 한다. 그는 카파도키아의 비잔티움을 찾을 수 있는 증거를 넘기며 고향을 지켜 달라고, 이 전쟁에서 잃어버린 명예를 되찾게 해 달라고 하고 숨진다. 에지오는 예니체리들에게 쫓기며 빠져나간다.",
@@ -3010,7 +3010,7 @@ window.AN_DEFAULT_DATA = (function () {
         sources: at(ACR_P14, [595, 1309])
       },
       {
-        id: "ev-acr-tulips", year: 1511, month: 8, game: "acr",
+        id: "ev-acr-tulips", year: 1511, month: 8, monthTo: 12, game: "acr",
         title: "작은 심부름",
         brief: "[[sofia-sartor|소피아]]는 마지막 암호를 풀려면 흰 튤립이 필요하다고 하고, [[ezio|에지오]]는 직접 튤립을 구해 [[hagia-sophia|아야소피아]] 동쪽 공원에서 그녀를 만난다.",
         summary: "[[sofia-sartor|소피아]]는 [[ezio|에지오]]에게 알리기에리 단테의 작품을 읽고 있다며, 새로운 인쇄소를 알아보러 아드리아노플에 5~6일 다녀와야 하는데 에스코트가 필요하다고 한다. 에지오가 시간이 별로 없다고 하자 소피아는 마지막 암호를 풀어 보겠다며, 해가 질 때까지 싱싱한 흰 튤립 꽃다발이 필요하다고 한다. 에지오는 상인에게 튤립이 다 떨어졌다는 말을 듣고 직접 튤립을 구해 [[hagia-sophia|아야소피아]] 동쪽 공원에서 소피아를 만난다. 꽃을 받은 소피아는 에지오가 참 신비스럽다고 하고, 마지막 암호는 시간이 걸렸지만 풀었다고 한다.",
@@ -3018,14 +3018,14 @@ window.AN_DEFAULT_DATA = (function () {
         sources: at(ACR_P14, [1475, 1995])
       },
       {
-        id: "ev-acr-maiden-key", year: 1511, month: 8, game: "acr",
+        id: "ev-acr-maiden-key", year: 1511, month: 8, monthTo: 12, game: "acr",
         title: "처녀의 탑과 네 번째 열쇠",
         summary: "[[ezio|에지오]]는 [[sofia-sartor|소피아]]가 해독한 마지막 단서를 따라 처녀의 탑으로 가서, 네 번째 [[masyaf|마샤프]] 열쇠를 손에 넣는다.",
         links: ["constantinople"],
         sources: at(ACR_P15, [101, 754])
       },
       {
-        id: "ev-acr-mixed-tidings", year: 1511, month: 8, game: "acr",
+        id: "ev-acr-mixed-tidings", year: 1511, month: 8, monthTo: 12, game: "acr",
         title: "많은 사건의 운반자",
         brief: "[[tarik-barleti|타릭]]이 배신자가 아니었다는 말에 [[suleiman|쉴레이만]]은 자책하고, [[ezio|에지오]]에게 카파도키아행 배편을 마련해 준다. [[ahmet|아메드]]는 타릭의 죽음이 자신에게 덮어씌워질까 걱정한다.",
         summary: "[[ezio|에지오]]는 [[suleiman|쉴레이만]]에게 [[tarik-barleti|타릭]]이 배신자가 아니었고 그 역시 비잔티움을 추적하고 있었다고 알린다. 쉴레이만은 너무 빠른 결단을 내렸다며 자책하고, 에지오는 타릭이 끝까지 할아버지에게 충성했으며 그의 바람대로 이 도시를 지켜야 한다고 한다. 쉴레이만은 선의의 결과가 너무 끔찍하다며 타릭을 안타까워하고, 무기가 도착한 [[cappadocia|카파도키아]]로 가는 배편을 마련해 주겠다고 한다. 그때 [[ahmet|아메드]]가 들이닥쳐 타릭이 살해당했으며, 자신과 그의 다툼이 알려져 있어 [[janissaries|예니체리]]가 자신을 이 범죄의 배후로 몰 것이고 이 소식이 아버지에게 들어가면 도시에서 추방당할 것이라고 한다. 쉴레이만은 에지오를 자신의 유럽인 조언자 마르첼로라고 소개하고, 아메드에게 범인을 추적할 테니 참으라고 한다.",
