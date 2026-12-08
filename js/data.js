@@ -4467,7 +4467,6 @@ window.AN_DEFAULT_DATA = (function () {
       {
         id: "ev-acl-aveline-brotherhood", year: 1759, yearVerified: true, game: "acl",
         title: "아블린의 암살단 입단",
-        brief: "어쌔신 크리드: 리버레이션 도입부의 [[abstergo|앱스테르고]] 화면에서 언급된다. [[new-orleans|뉴올리언스]]에서 태어난 [[aveline|아블린 드 그랑프레]]는 1759년 [[assassins|암살단]]에 들어갔다.",
         summary: "어쌔신 크리드: 리버레이션 도입부의 [[abstergo|앱스테르고]] 화면에서 언급된다. 화면에 뜬 [[aveline|아블린 드 그랑프레]]의 소개에 따르면 그녀는 [[new-orleans|뉴올리언스]]에서 태어났고, 프랑스계와 아프리카계 혈통이며, 1759년 [[assassins|암살단]]에 들어갔다. 한글 자막은 아블린을 두 신분 사회에 걸쳐 있는 18세기의 암살자라고 소개한다.",
         links: [],
         sources: at(ACL_P1, [80, 100])
@@ -4523,7 +4522,6 @@ window.AN_DEFAULT_DATA = (function () {
       {
         id: "ev-acl-agate-letter", year: 1765, yearVerified: true, game: "acl",
         title: "스승의 부름",
-        brief: "[[dabbadie|다바디 총독]]을 제거하고 2년이 지났지만 [[aveline|아블린]]은 [[de-ferrer|페레]]의 흔적을 찾지 못했다. 스승 [[agate|아가테]]는 편지로 벌집을 치워 버릴 때가 왔다며 자신을 찾아오라고 한다.",
         summary: "어쌔신 크리드: 리버레이션 영상의 [[animus|애니머스]] 메모리 정보에 따르면 [[aveline|아블린]]이 [[dabbadie|다바디]] 총독을 제거하고 2년이 흘렀고, 그동안 아블린은 [[de-ferrer|페레]]의 흔적을 전혀 찾지 못했지만 그의 계획은 여전히 [[new-orleans|뉴올리언스]] 사람들을 위협하고 있다. 스승 [[agate|아가테]]는 편지에서 벌집이 계속 자라고 있어 그동안 안전을 생각해 두었지만 이제 찾아서 치워 버릴 때가 온 것 같다며, 잠재력을 활용해 자신을 찾아오라고 한다. 아블린은 단서를 따라 습지 깊은 곳의 아가테를 찾아간다.",
         links: ["louisiana-bayou"],
         sources: at(ACL_P2, [30, 215])
@@ -4531,7 +4529,6 @@ window.AN_DEFAULT_DATA = (function () {
       {
         id: "ev-acl-false-mackandal", year: 1766, game: "acl",
         title: "가짜 마칸달",
-        brief: "[[agate|아가테]]는 습지 깊은 곳에서 사기꾼 하나가 [[francois-mackandal|프랑수아 마칸달]]이라고 자칭하며 세력을 넓히고 있다고 한다. 마칸달은 아가테가 일생을 바친 [[assassins|형제단]]의 지도자이자 그의 스승이었고, 화형당했다.",
         summary: "[[agate|아가테]]는 [[aveline|아블린]]에게 습지 깊은 곳에서 위험한 사기꾼 하나가 스스로를 [[francois-mackandal|프랑수아 마칸달]]이라고 부르며 세력을 넓히고 있다고 알린다. 그 이름은 아가테가 일생을 바쳤던 [[assassins|형제단]]의 지도자이자 사제였던 그의 스승의 이름이다. 아가테는 이 자가 누구이며 누구의 명령을 받는지 밝혀내라고 하고, 스승은 독의 달인이었다며 그가 쓰던 바람총을 아블린에게 건넨다. 멀리서 다트 한 발만 쏘아도 사람을 쓰러뜨릴 수 있어 들키지 않고 접근할 때 더욱 치명적인 무기다.",
         links: [],
         sources: at(ACL_P2, [215, 379])
@@ -4579,7 +4576,6 @@ window.AN_DEFAULT_DATA = (function () {
       {
         id: "ev-acl-whole-truth", year: 1766, month: 6, day: 23, game: "acl",
         title: "스승에게 한 보고",
-        brief: "[[aveline|아블린]]은 [[agate|아가테]]에게 사기꾼이 [[de-ferrer|페레]]와 손잡고 있었으며 스승을 끌어내려 했다고 보고한다. 아가테는 그렇게 되지 않아 다행이라며 페레는 나중에 대가를 치를 것이라고 한다.",
         summary: "[[aveline|아블린]]은 [[agate|아가테]]에게 사기꾼은 죽었고 [[de-ferrer|페레]]와 손을 잡고 있었다고 보고하고, 그가 스승이 모습을 드러내게 만들 것이라고 했다고 전한다. 아가테는 그렇게 되지 않아 다행이라며 만약 그렇게 됐다면 [[assassins|형제단]]은 우리를 살려 두지 않았을 것이라고 하고, 아블린이 습지의 벌집을 처리했지만 적어도 지금뿐이며 페레는 나중에 대가를 치를 것이라고 한다.",
         links: [],
         sources: at(ACL_P2, [2348, 2400])
@@ -4667,7 +4663,6 @@ window.AN_DEFAULT_DATA = (function () {
       {
         id: "ev-acl-rotten-barracks", year: 1771, game: "acl",
         title: "부패한 병영",
-        brief: "[[aveline|아블린]]은 병영에 숨어들어 병사를 매수하던 남자를 처치하고 편지를 찾는다. 습지를 장악하려면 스페인 군대 전체를 고용해도 좋다는 [[vazquez|바스케스]]의 편지였고, 아블린은 바스케스가 [[madeleine|스파이]]일지 의심한다.",
         summary: "[[aveline|아블린]]은 병영에 숨어들어 병사들을 매수하던 남자를 처치하고 그에게서 편지를 찾는다. 모병관에게 보내는 편지에는 광대한 습지를 과소평가하는 것 같다며 충분한 인력이 있어야 습지를 장악할 수 있으니 필요하면 스페인 군대 전체를 고용해도 좋다고 적혀 있고, 끝에 [[vazquez|바스케스]]라는 이름이 있다. 아블린은 [[de-ferrer|페레]]가 [[chichen-itza|치첸이차]]에서 말한 적이 있는 이름이라며 그가 [[madeleine|스파이]]였느냐고 생각하고, [[agate|아가테]]와 밀수꾼들에게 알려야 한다고 한다.",
         links: [],
         sources: at(ACL_P6, [377, 900])
@@ -4683,7 +4678,6 @@ window.AN_DEFAULT_DATA = (function () {
       {
         id: "ev-acl-lighthouse", year: 1771, game: "acl",
         title: "등대",
-        brief: "밀수꾼들을 찾아간 [[aveline|아블린]]은 [[roussillon|루시용]]에게서 [[vazquez|바스케스]]가 내일 보급선을 빼돌릴 계획이라는 말을 듣는다. 루시용의 제안으로 아블린은 폰차트레인 호수의 등대를 조작해 보급선이 정박지를 찾지 못하게 한다.",
         summary: "[[aveline|아블린]]은 오랜만에 밀수꾼들을 찾아간다. [[roussillon|루시용]]은 스페인 군인들이 잔뜩 나타났다며 그다지 남자답거나 충성심이 있어 보이지는 않았다고 하고, 아블린이 [[vazquez|바스케스]]에게 매수당한 사람들이라고 하자 병사들이 이야기하는 걸 들었다며 바스케스가 내일 보급선을 빼돌린다고 했다고 알린다. 아블린이 우리가 먼저 빼돌리자고 하자 루시용은 폰차트레인 호수의 등대를 조작하면 보급선이 정박지를 찾지 못할 것이라고 제안하고, 아블린은 등대를 조작하러 간다.",
         links: ["elise-lafleur", "louisiana-bayou"],
         sources: at(ACL_P6, [1420, 1670])
@@ -4715,7 +4709,6 @@ window.AN_DEFAULT_DATA = (function () {
       {
         id: "ev-acl-citizen-e-5", year: 1776, game: "acl",
         title: "에루디토의 해킹: 아버지의 고백",
-        brief: "[[erudito|에루디토]]가 보여 준 숨겨진 장면에서, 병석의 [[philippe-de-grandpre|아버지]]는 [[aveline|아블린]]을 잔으로 여기고 할 수만 있다면 결혼했을 것이며 [[madeleine|마들렌]]과의 결혼은 사업의 일환이었다고, 그녀가 자신을 설득했다고 털어놓는다.",
         summary: "[[erudito|에루디토]]가 보여 준 숨겨진 장면에서, 병석의 [[philippe-de-grandpre|아버지]]는 [[aveline|아블린]]에게 왜 날 떠났느냐며 할 수만 있다면 당신과 결혼했을 것이라고, 자신의 결혼은 사업의 일환이었고 그녀가 자신을 설득했다고, 법이 달랐다면 하고 용서해 줄 수 있겠느냐고 묻는다. 아블린을 어머니 [[jeanne|잔]]으로 여기고 하는 말이다.",
         links: ["madeleine"],
         sources: at(ACL_P8, [891, 1000])
@@ -4786,7 +4779,6 @@ window.AN_DEFAULT_DATA = (function () {
       {
         id: "ev-ac4-storm", year: 1715, yearVerified: true, month: 6, game: "ac4",
         title: "폭풍 속의 해전",
-        brief: "보나비스타 곶 근처의 폭풍 속에서 [[edward-kenway|에드워드]]가 탄 배는 군함과 싸운다. 조타수가 죽자 에드워드가 키를 잡아 군함을 침몰시키지만, 탄약고에 불이 붙어 배가 폭발하고 에드워드는 바다로 떨어진다.",
         summary: "어쌔신 크리드 IV: 블랙 플래그 영상에는 '보나비스타 곶 1715년 6월'이라는 화면이 나온다. 폭풍 속에서 [[edward-kenway|에드워드 켄웨이]]가 탄 배는 군함과 싸운다. 조타수가 죽었다며 누구든 키를 잡으라는 선장의 외침에 에드워드가 키를 잡고, 더 가까이 붙어야 침몰시킬 수 있다는 말에 따라 포격을 퍼부어 군함을 침몰시킨다. 그러나 탄약고에 불이 붙어 폭발이 일어나고 에드워드는 바다로 떨어진다.",
         links: [],
         sources: at(AC4_P1, [177, 410])
@@ -5098,7 +5090,6 @@ window.AN_DEFAULT_DATA = (function () {
       {
         id: "ev-ac4-gunpowder-plot", year: 1718, month: 7, game: "ac4",
         title: "화약통 작전",
-        brief: "[[edward-kenway|에드워드]]는 [[nassau|나소]]는 끝났다며 [[charles-vane|베인]]과 함께 그날 밤 몰래 빠져나가기로 한다. 영국군의 화약과 송진을 훔쳐 [[jack-rackham|랙컴]]의 배를 화공선으로 만들고 봉쇄된 항구로 돌진시키자는 계획에 따라, 에드워드는 영국군의 화약을 훔친다.",
         summary: "어쌔신 크리드 IV: 블랙 플래그 플레이16이다. [[edward-kenway|에드워드]]는 [[charles-vane|베인]]에게 [[nassau|나소]]는 끝났다며 오늘 밤 몰래 빠져나가 자기 은신처에서 다시 모이자고 한다. 영국군이 해변에 쌓아 둔 보급품에서 화약과 송진을 훔쳐 화공선을 만들고, 불을 붙여 봉쇄된 항구로 돌진시키자는 것이다. 베인은 지금은 선장 노릇을 못 하는 [[jack-rackham|랙컴]]의 배를 쓰자고 하고, 에드워드는 양심의 가책은 전혀 없다고 한다. 베인이 송진을 맡고, 에드워드는 영국군 야영지에서 화약을 훔친다.",
         links: [],
         sources: at(AC4_P16, [874, 1297])
