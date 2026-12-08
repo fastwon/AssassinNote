@@ -2108,7 +2108,7 @@ window.AN_DEFAULT_DATA = (function () {
         sources: at(AC2_P32, [2040, 2325])
       },
       {
-        id: "ev-acb-leave-vault", year: 1499, yearVerified: true, month: 12, game: "acb",
+        id: "ev-acb-leave-vault", year: 1499, yearVerified: true, month: 12, day: 28, game: "acb",
         title: "지하금고를 나서다",
         brief: "1499년 12월, [[minerva|미네르바]]가 사라진 [[vault|지하금고]]를 빠져나온 [[ezio|에지오]]를 [[mario-auditore|마리오]]가 맞이하며 서둘러 바티칸을 떠나자고 한다.",
         summary: "어쌔신 크리드: 브라더후드는 [[minerva|미네르바]]가 사라진 직후의 [[vault|지하금고]]에서 시작하고, 화면에 '바티칸 1499년 12월'이 나온다. 금고를 빠져나온 [[ezio|에지오]]에게 [[mario-auditore|마리오]]가 위에서 \"인간의 손에 있는 것보다 땅속에 있는 것이 훨씬 낫지\"라고 말한다. 마리오는 군대를 상대로 에지오 한 명만 보내 많이 걱정했다며 서둘러 올라오라고 한다. 에지오가 자신이 본 것을 믿지 못할 거라고 하자, 마리오는 그 이야기를 들을 수 있게 꼭 살아남으라고 하고, 오늘 밤 [[rodrigo-borgia|보르지아]]는 목숨을 잃은 수많은 사람 때문에 슬퍼하게 될 거라고 말한다.",
@@ -2116,21 +2116,21 @@ window.AN_DEFAULT_DATA = (function () {
         sources: at(ACB_P1, [420, 436], [540, 560], [600, 620])
       },
       {
-        id: "ev-acb-sistine-escape", year: 1499, yearVerified: true, month: 12, game: "acb",
+        id: "ev-acb-sistine-escape", year: 1499, yearVerified: true, month: 12, day: 28, game: "acb",
         title: "시스티나 예배당 탈출",
         summary: "[[ezio|에지오]]와 [[mario-auditore|마리오]]는 사제들이 모인 시스티나 예배당을 지나 빠져나간다. 사제들은 암살자가 신성한 장소를 모독하고 있다며 신께서 죄의 대가를 내리실 거라고 외친다. 마리오가 [[rodrigo-borgia|로드리고]]가 이렇게 만들었냐고 묻자, 에지오는 그가 복부에 칼을 찔렀지만 갑옷이 막아 줬다고 답한다. 둘은 경비병들과 싸우며 지붕으로 올라가고, 에지오가 노인치고는 제법이라고 하자 마리오도 너도 제법이라고 받아친다.",
         links: [],
         sources: at(ACB_P1, [630, 720])
       },
       {
-        id: "ev-acb-apple-to-mario", year: 1499, yearVerified: true, month: 12, game: "acb",
+        id: "ev-acb-apple-to-mario", year: 1499, yearVerified: true, month: 12, day: 28, game: "acb",
         title: "선악과를 마리오에게",
         summary: "바티칸을 빠져나와 [[rome|로마]]의 지붕 위에 선 [[ezio|에지오]]가 빛나는 [[temple-treasure|선악과]]를 들고 있자, [[mario-auditore|마리오]]는 이 결정은 에지오 스스로 내려야 하니 어서 결정하라고 한다. 그리고 자신에게 달라며, 나중에 다시 기회가 있을 거라고 한다. 에지오는 선악과를 마리오에게 건네고, 두 사람은 지붕에서 뛰어내린다.",
         links: [],
         sources: at(ACB_P1, [875, 905])
       },
       {
-        id: "ev-acb-claudia-born", year: 1461, yearVerified: true, game: "acb",
+        id: "ev-acb-claudia-born", year: 1461, yearVerified: true, month: 1, day: 2, game: "acb",
         title: "클라우디아 아디토레 출생",
         summary: "어쌔신 크리드: 브라더후드의 데이터베이스 카드에서 언급된다. [[giovanni-auditore|지오반니]]와 [[maria-auditore|마리아 아디토레]]의 셋째 아이이자 장녀인 [[claudia|클라우디아]]는 1461년에 태어났다.",
         links: ["auditore-family"],
@@ -2158,7 +2158,7 @@ window.AN_DEFAULT_DATA = (function () {
         sources: at(ACB_P2, [1026, 1029])
       },
       {
-        id: "ev-acb-girolamo-killed", year: 1488, yearVerified: true, game: "acb",
+        id: "ev-acb-girolamo-killed", year: 1488, yearVerified: true, month: 4, day: 14, game: "acb",
         title: "지롤라모 리아리오 피살",
         summary: "어쌔신 크리드: 브라더후드의 데이터베이스 카드에서 언급된다. 남편에게 원한을 품은 누군가의 사주로 [[orsi|오르시 형제]]가 1488년 [[caterina|카테리나]]의 남편 [[girolamo-riario|지롤라모 리아리오]]를 청부살인한다. 그 뒤 카테리나는 [[forli|포를리]]와 이몰라의 최고 권력자가 된다.",
         links: [],
