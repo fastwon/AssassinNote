@@ -216,6 +216,21 @@
   // source: { url: "https://youtu.be/영상ID", t: 초 }
   const VIDEOS = DEFAULTS.videos || [];
 
+  // 문서가 어느 작품에 나오는지: 출처 영상을 쓰는 사건의 작품으로 정한다(언급만 된 작품도 포함).
+  // 사건에 쓰이지 않은 영상은 제목 앞 [작품명]이 같은 다른 영상의 작품을 따른다.
+  function articleGames(a) {
+    const urlGames = {}, prefixGames = {};
+    for (const e of events()) for (const s of e.sources || []) (urlGames[s.url] = urlGames[s.url] || new Set()).add(e.game);
+    const prefixOf = (url) => { const v = VIDEOS.find((x) => x.url === url); const m = v && v.title.match(/^\[[^\]]+\]/); return m ? m[0] : null; };
+    for (const v of VIDEOS) { const pf = prefixOf(v.url); if (pf && urlGames[v.url] && urlGames[v.url].size === 1) prefixGames[pf] = [...urlGames[v.url]][0]; }
+    const out = new Set();
+    for (const s of a.sources || []) {
+      if (urlGames[s.url]) urlGames[s.url].forEach((g) => out.add(g));
+      else { const g = prefixGames[prefixOf(s.url)]; if (g) out.add(g); }
+    }
+    return out;
+  }
+
   function fmtTime(sec) {
     const h = Math.floor(sec / 3600), m = Math.floor((sec % 3600) / 60), s = sec % 60;
     const pad = (n) => String(n).padStart(2, "0");
@@ -632,8 +647,10 @@
   // ---------- 위키 목록 ----------
   function viewWikiList(params) {
     setTitle("위키");
-    const state = { q: params.get("q") || "", cat: params.get("cat") || "" };
+    const state = { q: params.get("q") || "", cat: params.get("cat") || "", game: params.get("game") || "" };
     const cats = [...new Set(articles().map((a) => a.category || "기타"))].sort(byKo);
+    const gamesOf = new Map(articles().map((a) => [a.id, articleGames(a)]));
+    const usedGames = GAMES.filter((g) => [...gamesOf.values()].some((s) => s.has(g.id)));
     document.getElementById("topSearchInput").value = state.q;
 
     app.innerHTML = `
@@ -647,6 +664,10 @@
       <div class="card toolbar">
         <div class="toolbar-row">
           <input type="search" id="wkSearch" placeholder="제목, 별칭, 내용으로 검색" value="${esc(state.q)}">
+          <select id="wkGame" aria-label="작품 필터">
+            <option value="">모든 작품</option>
+            ${usedGames.map((g) => `<option value="${g.id}" ${g.id === state.game ? "selected" : ""}>${esc(g.title)}</option>`).join("")}
+          </select>
         </div>
         <div class="chips" id="wkCats">
           <button type="button" class="chip ${!state.cat ? "on" : ""}" data-cat="">전체</button>
@@ -661,12 +682,13 @@
       const p = new URLSearchParams();
       if (state.q) p.set("q", state.q);
       if (state.cat) p.set("cat", state.cat);
+      if (state.game) p.set("game", state.game);
       const qs = p.toString();
       history.replaceState(null, "", `#/wiki${qs ? "?" + qs : ""}`);
     };
     const renderList = () => {
       const q = state.q.trim().toLowerCase();
-      const scored = articles().filter((a) => !state.cat || (a.category || "기타") === state.cat).map((a) => {
+      const scored = articles().filter((a) => (!state.cat || (a.category || "기타") === state.cat) && (!state.game || gamesOf.get(a.id).has(state.game))).map((a) => {
         if (!q) return [a, 0];
         const title = `${a.title} ${(a.aliases || []).join(" ")}`.toLowerCase();
         if (title.includes(q)) return [a, 2];
@@ -687,6 +709,7 @@
     };
 
     document.getElementById("wkSearch").addEventListener("input", (ev) => { state.q = ev.target.value; renderList(); syncUrl(); });
+    document.getElementById("wkGame").addEventListener("change", (ev) => { state.game = ev.target.value; renderList(); syncUrl(); });
     document.getElementById("wkCats").addEventListener("click", (ev) => {
       const btn = ev.target.closest("[data-cat]");
       if (!btn) return;
