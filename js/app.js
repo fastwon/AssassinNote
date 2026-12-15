@@ -231,6 +231,22 @@
     return out;
   }
 
+  // 인물 생몰년: life = { born: {y, m, d, c(경), decade(년대), before(이전)}, died: {...} }
+  function fmtLifeDate(x, short) {
+    if (!x) return "?";
+    if (x.y < 0) return `기원전 ${(-x.y).toLocaleString("ko-KR")}년${x.before ? " 이전" : x.c ? "경" : ""}`;
+    if (x.decade) return `${x.y}년대`;
+    let t = `${x.y}년`;
+    if (!short && x.m) t += ` ${x.m}월${x.d ? ` ${x.d}일` : ""}`;
+    return x.c ? `${t}경` : t;
+  }
+  function lifeText(a, short) {
+    const L = a.life;
+    if (!L || (!L.born && !L.died)) return "";
+    if (!L.died) return L.born.y >= 1900 ? `${fmtLifeDate(L.born, short)} ~` : `${fmtLifeDate(L.born, short)} ~ ?`;
+    return `${fmtLifeDate(L.born, short)} ~ ${fmtLifeDate(L.died, short)}`;
+  }
+
   function fmtTime(sec) {
     const h = Math.floor(sec / 3600), m = Math.floor((sec % 3600) / 60), s = sec % 60;
     const pad = (n) => String(n).padStart(2, "0");
@@ -704,6 +720,7 @@
         <a class="card wiki-card" href="#/wiki/${enc(a.id)}">
           <span class="tag">${esc(a.category || "기타")}</span>
           <h3>${esc(a.title)}</h3>
+          ${lifeText(a, true) ? `<div class="card-life">${esc(lifeText(a, true))}</div>` : ""}
           <p>${esc(plain(a.summary))}</p>
         </a>`).join("")}</div>`;
     };
@@ -744,6 +761,7 @@
         <article class="card article">
           <div class="breadcrumb"><a href="#/wiki">위키</a> › <a href="#/wiki?cat=${enc(a.category || "기타")}">${esc(a.category || "기타")}</a></div>
           <h1>${esc(a.title)}</h1>
+          ${lifeText(a) ? `<div class="lifespan">${esc(lifeText(a))}</div>` : ""}
           ${(a.aliases || []).length ? `<div class="aliases">다른 이름: ${a.aliases.map(esc).join(", ")}</div>` : ""}
           ${a.summary ? `<p class="lead">${inline(a.summary)}</p>` : ""}
           ${toc.length >= 3 ? `<nav class="toc"><strong>목차</strong><ol>${toc.map((t) => `<li><a href="#" data-scroll="${t.id}">${esc(plain(t.title))}</a></li>`).join("")}</ol></nav>` : ""}
